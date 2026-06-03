@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nós Contra o Tempo</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#121212;
+color:white;
+}
+
+.hero{
+padding:40px;
+display:flex;
+align-items:end;
+gap:30px;
+background:linear-gradient(
+180deg,
+#5c2645,
+#121212
+);
+min-height:400px;
+}
+
+.cover{
+width:250px;
+height:250px;
+object-fit:cover;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,.5);
+}
+
+.album-info h1{
+font-size:4rem;
+margin:10px 0;
+}
+
+.album-info p{
+opacity:.8;
+}
+
+.play-btn{
+margin-top:20px;
+background:#1DB954;
+border:none;
+width:65px;
+height:65px;
+border-radius:50%;
+font-size:28px;
+cursor:pointer;
+}
+
+.content{
+padding:30px;
+}
+
+.track{
+background:#181818;
+padding:20px;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+.track:hover{
+background:#242424;
+}
+
+.track h3{
+margin-bottom:10px;
+}
+
+audio{
+width:100%;
+}
+
+.gallery{
+margin-top:50px;
+}
+
+.gallery h2{
+margin-bottom:20px;
+}
+
+.photos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.photos img{
+width:100%;
+border-radius:15px;
+}
+
+footer{
+padding:50px;
+text-align:center;
+opacity:.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+
+<img src="foto1.jpg" class="cover">
+
+<div class="album-info">
+
+<p>ÁLBUM EXCLUSIVO</p>
+
+<h1>Nós Contra o Tempo</h1>
+
+<p>
+Joaquim & ❤️
+</p>
+
+<button class="play-btn">▶</button>
+
+</div>
+
+</div>
+
+<div class="content">
+
+<h2>Faixas</h2>
+
+<br>
+
+<div class="track">
+
+<h3>01 • Começo e Fim</h3>
+
+<audio controls>
+<source src="musica1.mp3">
+</audio>
+
+</div>
+
+<div class="track">
+
+<h3>02 • Parar o Tempo</h3>
+
+<audio controls>
+<source src="musica2.mp3">
+</audio>
+
+</div>
+
+<div class="gallery">
+
+<h2>📸 Nossas Memórias</h2>
+
+<div class="photos">
+
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+Feito com amor ❤️
+</footer>
+
+</body>
+</html>
